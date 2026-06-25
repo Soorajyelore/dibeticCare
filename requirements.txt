@@ -54,6 +54,7 @@ ipykernel
 fastapi
 uvicorn
 pydantic
+gunicorn
 
 # ==========================
 # API Testing
