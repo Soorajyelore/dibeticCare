@@ -1,0 +1,97 @@
+# ==========================
+# Core Data Science
+# ==========================
+numpy
+pandas
+scipy
+
+# ==========================
+# Visualization
+# ==========================
+matplotlib
+seaborn
+plotly
+
+# ==========================
+# Machine Learning
+# ==========================
+scikit-learn
+xgboost
+lightgbm
+catboost
+
+# ==========================
+# Model Saving
+# ==========================
+joblib
+pickle-mixin
+
+# ==========================
+# Hyperparameter Tuning
+# ==========================
+optuna
+
+# ==========================
+# Imbalanced Dataset Handling
+# ==========================
+imbalanced-learn
+
+# ==========================
+# Feature Engineering
+# ==========================
+feature-engine
+
+# ==========================
+# Jupyter Notebook
+# ==========================
+jupyter
+notebook
+ipykernel
+
+# ==========================
+# FastAPI
+# ==========================
+fastapi
+uvicorn
+pydantic
+
+# ==========================
+# API Testing
+# ==========================
+requests
+
+# ==========================
+# Environment Variables
+# ==========================
+python-dotenv
+
+# ==========================
+# Logging
+# ==========================
+loguru
+
+# ==========================
+# Database (Optional)
+# ==========================
+sqlalchemy
+
+# ==========================
+# Testing
+# ==========================
+pytest
+
+# ==========================
+# Data Validation
+# ==========================
+great-expectations
+
+# ==========================
+# MLOps (Optional)
+# ==========================
+mlflow
+
+# ==========================
+# Code Quality
+# ==========================
+black
+flake8
